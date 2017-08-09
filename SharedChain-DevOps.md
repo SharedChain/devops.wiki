@@ -1,0 +1,1 @@
+Here we'll document and discuss the building and maintenance of the SharedChain services in hopes of providing other developers and sysadmins with insights and ideas as well as being able better provide our services.
