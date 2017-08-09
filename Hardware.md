@@ -10,6 +10,16 @@ We assume other blockchains are or will be similar.
 We also want to account for running main and testnet.
 Ideally we'll be able to support multiple concurrent versions of testnet.
 
+So we'll start with a guesstimate of 3GB RAM and 250GB of drive space for each crypto currency or service.
+
+We'll release as soon as tunnels to the first blockchain are stable.
+We will be supporting them in the following order barring any strong community feedback.
+
+1. Bitcoin
+1. MaidSafe
+1. Ethereum
+1. LiteCoin
+
 ## To Docker or not to Docker
 
 ## Current Hardware
