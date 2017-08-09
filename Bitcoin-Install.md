@@ -1,1 +1,0 @@
-We'll break down a basic full node install and securely provisioning access to it in the cloud.
